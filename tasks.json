@@ -1,0 +1,4 @@
+[
+    {"id": 1, "title": "Sample task: edit or delete me", "done": false},
+    {"id": 2, "title": "Sample completed task", "done": true}
+]
